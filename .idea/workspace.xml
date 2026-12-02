@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="82787e48-38fe-4f13-9675-d22bfa4002f4" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/styles/default.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/styles/styles.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="7.091023029780538E-8" />
+      <entry key="MS500" value="0.05381107704942888" />
+      <entry key="S2" value="1.4170095921470518" />
+      <entry key="S5" value="3.13469584908598" />
+      <entry key="S10" value="4.5573803152929235" />
+      <entry key="S30" value="7.143226675550672" />
+      <entry key="S60" value="8.87079660894091" />
+      <entry key="M2" value="11.531126317893792" />
+      <entry key="M5" value="28.523561960698764" />
+      <entry key="M10" value="75.54434405092721" />
+      <entry key="M15" value="132.71974661872645" />
+      <entry key="M30" value="284.48601736575836" />
+      <entry key="H1" value="453.89319137151614" />
+      <entry key="H2" value="586.1419577790119" />
+      <entry key="H4" value="669.7326612038511" />
+      <entry key="D1" value="750.48791775454" />
+      <entry key="W1" value="765.4688539331094" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000126087456" />
+      <entry key="S5" value="1.0006922592276735" />
+      <entry key="S10" value="1.026310819593346" />
+      <entry key="S30" value="1.29745725353983" />
+      <entry key="S60" value="1.560913288416344" />
+      <entry key="M2" value="2.121905913646907" />
+      <entry key="M5" value="5.569950508159249" />
+      <entry key="M10" value="13.41519185611746" />
+      <entry key="M15" value="21.748649766817298" />
+      <entry key="M30" value="42.05691875825342" />
+      <entry key="H1" value="63.709826999427364" />
+      <entry key="H2" value="80.33171447646403" />
+      <entry key="H4" value="90.77071847341426" />
+      <entry key="D1" value="100.82331783640066" />
+      <entry key="W1" value="102.68545167751739" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3267142147594036E-4" />
+      <entry key="MS500" value="0.20919112539806964" />
+      <entry key="S2" value="1.9705635814133573" />
+      <entry key="S5" value="3.8920298113738028" />
+      <entry key="S10" value="5.44344466807179" />
+      <entry key="S30" value="8.384494574622494" />
+      <entry key="S60" value="10.400558293131542" />
+      <entry key="M2" value="13.63348767913439" />
+      <entry key="M5" value="34.07117156203707" />
+      <entry key="M10" value="88.9270891182251" />
+      <entry key="M15" value="154.4301850105299" />
+      <entry key="M30" value="326.5027940382958" />
+      <entry key="H1" value="517.5715810440928" />
+      <entry key="H2" value="666.453588194169" />
+      <entry key="H4" value="760.4919689155835" />
+      <entry key="D1" value="851.309114468753" />
+      <entry key="W1" value="868.1539967950116" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Mvk34R9T6gySyDbRZYFNPsETc6" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="index.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/weather_app/index.html" useBuiltInWebServerPort="true">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JavaScript Debug.index.html" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.202" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="82787e48-38fe-4f13-9675-d22bfa4002f4" name="Changes" comment="" />
+      <created>1796238226284</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796238226284</updated>
+      <workItem from="1796238234694" duration="369000" />
+      <workItem from="1796238691698" duration="4966000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
